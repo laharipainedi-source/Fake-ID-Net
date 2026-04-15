@@ -16,7 +16,7 @@ from keras.optimizers import Adam
 from keras.utils.np_utils import to_categorical
 
 main = Tk()
-main.title("Fake Account Detection Using Machine Learning and Data Science")
+main.title("Fake Account Detection Using Machine Learning and ANN")
 main.geometry("1300x1200")
 main.config(bg="lightgreen")
 
