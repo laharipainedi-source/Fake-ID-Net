@@ -135,7 +135,7 @@ def close():
     main.destroy()
 
 font = ('times', 15, 'bold')
-title = Label(main, text='Fake Account Detection Using Machine Learning and Data Science')
+title = Label(main, text='Fake Account Detection Using Machine Learning and Artificial Neural Networks')
 #title.config(bg='powder blue', fg='olive drab')  
 title.config(font=font)           
 title.config(height=3, width=120)       
